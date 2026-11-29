@@ -1,0 +1,16 @@
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# Build folders
+out/
+bin/
+build/
+target/
+
+# VS Code settings
+.vscode/
+# Exclude personal item records
+data/*.csv
